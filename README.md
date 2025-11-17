@@ -252,12 +252,13 @@ docker-compose down -v
 
 ## 📝 Submission Guidelines
 
-1. **Implement all core requirements**
-2. **Add brief comments explaining complex logic**
-3. **Include any additional setup steps in this README**
-4. **Test your endpoints** and ensure they work
-5. **Commit your code** with meaningful messages
+1. **Create a branch**
+2. **Implement core requirements**
+3. **Add brief comments explaining complex logic**
+4. **Include any additional setup steps in this README**
+5. **Test your endpoints** and ensure they work
+6. **Commit your code** with meaningful messages
+7. **Can delete any of the todos in code once implemented**
 
-**Time Estimate: 4-6 hours**
 
 Good luck! 🚀
